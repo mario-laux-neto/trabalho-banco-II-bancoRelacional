@@ -1,0 +1,76 @@
+# ============================================
+# NODE / EXPRESS / JAVASCRIPT
+# ============================================
+
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Env files (NUNCA subir senha do banco)
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+tmp/
+temp/
+.cache/
+.eslintcache
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS / system files
+.DS_Store
+Thumbs.db
+
+# Coverage tools
+coverage/
+*.lcov
+
+# Optional dependencies
+bower_components/
+
+# TypeScript build (caso use no futuro)
+*.tsbuildinfo
+
+# ============================================
+# BACKEND / DATABASE
+# ============================================
+
+# Postgres dump files
+*.sql
+*.dump
+*.backup
+
+# Docker data (caso use no futuro)
+docker-data/
+
+# PM2 logs
+pm2-logs/
+pids/
+*.pid
+
+# ============================================
+# ONE DRIVE / WINDOWS
+# ============================================
+
+# Evita sync involuntário do OneDrive
+~$*
+*.tmp
+desktop.ini
+
+# ============================================
+# END
+# ============================================
